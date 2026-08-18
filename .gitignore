@@ -226,4 +226,11 @@ gradle-app.setting
 # Java heap dump
 *.hprof
 
+# Leaf local config and generated test output
+application-local.yml
+*.pem
+test-results/
+playwright-report/
+e2e/.auth/
+
 # End of https://www.toptal.com/developers/gitignore/api/macos,java,gradle,node

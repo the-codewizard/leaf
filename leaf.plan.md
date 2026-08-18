@@ -231,12 +231,13 @@ leaf/
 
 Goal: a verified toolchain and an empty git repo to build in. About 20 minutes.
 
-- [ ] Confirm JDK 21 with `java -version` and `JAVA_HOME` set
-- [ ] Confirm Node 22 or newer with `node -v`, plus `npm -v`
-- [ ] Confirm `git --version` and that you can register OAuth Apps on your account
-- [ ] Confirm ports 8080 and 4200 are free
-- [ ] Choose the project folder (I will look for an existing `Projects`, `Developer`, or `repos` directory and ask if ambiguous), create `leaf/`, `git init`, and `move_agent_to_root` into it
-- [ ] Commit a `.gitignore` covering `build/`, `.gradle/`, `node_modules/`, `dist/`, `application-local.yml`, `.env`, `*.pem`, `test-results/`, `playwright-report/`, and `e2e/.auth/`
+- [x] Confirm JDK 21 with `java -version` and `JAVA_HOME` set
+- [x] Confirm Node 22 or newer with `node -v`, plus `npm -v`
+- [x] Confirm `git --version`
+- [x] Confirm that you can register OAuth Apps on your account
+- [x] Confirm ports 8080 and 4200 are free
+- [x] Choose the project folder (I will look for an existing `Projects`, `Developer`, or `repos` directory and ask if ambiguous), create `leaf/`, `git init`, and `move_agent_to_root` into it
+- [x] Commit a `.gitignore` covering `build/`, `.gradle/`, `node_modules/`, `dist/`, `application-local.yml`, `.env`, `*.pem`, `test-results/`, `playwright-report/`, and `e2e/.auth/`
 - [ ] Agree the commit convention (conventional commits) and commit lockfiles from the start
 
 Gradle is not needed; the generated backend ships `gradlew`.
